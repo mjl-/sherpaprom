@@ -1,4 +1,4 @@
-module github.com/mjl-/sherpaprom
+module xmjl.nl/sherpaprom
 
 go 1.12
 
